@@ -1,18 +1,29 @@
 ---
 import { Image } from 'astro:assets';
 import infinito from '../assets/brand/infinito.png';
+const tech = [...'TECHNOLOGY'];
 ---
 <div class="sello">
   <Image src={infinito} alt="" width={64} height={64} class="marca" />
-  <div><span class="slab">SAINT</span><span class="tech">TECHNOLOGY</span></div>
+  <div class="palabra">
+    <span class="slab">SAINT</span>
+    <span class="tech" aria-hidden="true">{tech.map((letra) => <span>{letra}</span>)}</span>
+    <span class="oculto">TECHNOLOGY</span>
+  </div>
 </div>
 
 <style>
   /* El sello es el mismo en todas las páginas. Mismo diseño: en celular se ve más chico, desde 900px a su tamaño completo. */
   .sello { display: flex; align-items: center; gap: 12px; }
   .sello :global(.marca) { width: 3rem; height: 3rem; }
-  .slab { display: block; font: 700 var(--fs-wordmark)/1 var(--font-zilla-slab); letter-spacing: 0.14em; }
-  .tech { display: block; margin-top: 4px; font: 500 var(--fs-wordmark-sub) var(--font-barlow); letter-spacing: 0.42em; color: var(--color-lilac); }
+  /* SAINT y TECHNOLOGY empiezan y terminan en la misma vertical (decisión de Saint, 2026-11-27).
+     SAINT fija el ancho: el margen negativo quita el espacio que el tracking deja después de la T.
+     TECHNOLOGY reparte sus letras de orilla a orilla de ese ancho, así coincide con cualquier fuente que cargue. */
+  .palabra { display: inline-grid; }
+  .slab { display: block; margin-right: -0.14em; font: 700 var(--fs-wordmark)/1 var(--font-zilla-slab); letter-spacing: 0.14em; }
+  .tech { display: flex; justify-content: space-between; margin-top: 4px; font: 500 var(--fs-wordmark-sub) var(--font-barlow); color: var(--color-lilac); }
+  /* Los lectores de pantalla leen la palabra entera, no letra por letra. */
+  .oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   @media (min-width: 900px) {
     .sello { gap: 16px; }
     .sello :global(.marca) { width: 4rem; height: 4rem; }
