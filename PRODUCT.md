@@ -8,7 +8,7 @@ web
 
 ## Users
 
-**Público principal: personas en México sin conocimientos técnicos que quieren entender y usar la inteligencia artificial** en su trabajo o en su vida diaria (profesionales, empleados, emprendedores). Llegan desde TikTok e Instagram, casi siempre desde el celular, donde Saint apenas empieza a publicar contenido: no lo conocen y no tienen razones previas para confiar en él. Su trabajo en el sitio: entender en segundos quién es Saint, por qué creerle y apuntarse a la lista de espera de la primera clase.
+**Público principal: profesionales en México de áreas fuera de la tecnología (salud, derecho, contabilidad, ventas y más) que quieren usar la inteligencia artificial como herramienta de trabajo** (también empleados y emprendedores). Saben usar una computadora en lo básico (navegar, correo, documentos), pero no programan ni tienen conocimientos avanzados (decisión de Saint, 2026-11-29). Llegan desde TikTok e Instagram, casi siempre desde el celular, donde Saint apenas empieza a publicar contenido: no lo conocen y no tienen razones previas para confiar en él. Su trabajo en el sitio: entender en segundos quién es Saint, por qué creerle y apuntarse a la lista de espera de la primera clase.
 
 **Segundo público: dueños de PyMEs mexicanas, profesionales independientes y startups** que necesitan un producto web o automatizar procesos con IA. Su trabajo: ver que Saint Technology puede construirlo y pedir una cotización por WhatsApp.
 
@@ -26,7 +26,7 @@ saintmrti.com es la página central de la marca personal de Saint-Martín Ménde
 
 ## Positioning
 
-Un programador que usa IA a diario para construir productos, la explica sin tecnicismos a quien no sabe nada de tecnología y además puede construirle la solución: del aprender al construir. Lo respalda una trayectoria profesional real (4+ años en desarrollo full stack y paso por 3 grandes compañías), no seguidores ni testimonios: quien lo descubre hoy no sabe nada de él.
+Un programador que usa IA a diario para construir productos, la explica sin tecnicismos a profesionales que no son de tecnología y además puede construirle la solución: del aprender al construir. Lo respalda una trayectoria profesional real (4+ años en desarrollo full stack y paso por 3 grandes compañías), no seguidores ni testimonios: quien lo descubre hoy no sabe nada de él.
 
 "Una clase, un tema, un pago" es el modelo comercial, no lo que lo distingue; no se vende como diferenciador.
 
@@ -73,7 +73,7 @@ Un programador que usa IA a diario para construir productos, la explica sin tecn
 ## Product Principles
 
 1. La confianza se gana con trayectoria real, no con prueba social inventada: 4+ años, trabajo en grandes compañías y un portafolio respaldan a alguien que apenas empieza a publicar. Lo que todavía no existe se muestra como "próximamente", no se maquilla.
-2. Claro para quien no sabe nada de tecnología: sin jerga, la IA se explica con ejemplos de su día a día.
+2. Claro para quien no es de tecnología: se da por hecho el uso básico de la computadora, nada más; sin jerga, la IA se explica con ejemplos de su trabajo.
 3. Cada oferta tiene su propia acción simple: lista de espera para la clase, WhatsApp para cotizar un servicio.
 4. Del aprender al construir: el sitio lleva de las clases a los servicios sin presión. Saint Technology es el siguiente paso, no el disfraz de la marca personal.
 5. Honestidad comercial: sin precios de servicios que no estén decididos, sin escasez falsa y sin fechas de fin inventadas.
