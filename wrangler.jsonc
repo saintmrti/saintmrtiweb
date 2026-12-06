@@ -13,5 +13,7 @@
     "directory": "./dist",
     // Una ruta que no existe muestra la página 404 del sitio, con estado 404.
     "not_found_handling": "404-page"
-  }
+  },
+  // Workers Builds ejecuta `wrangler preview`; el bloque vacío es obligatorio. `preview_urls: false` evita URLs públicas.
+  "previews": {}
 }
