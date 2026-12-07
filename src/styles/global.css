@@ -94,6 +94,29 @@
   .seccion { padding-block: clamp(64px, 9vw, 120px); }
   .banda { background: var(--color-band); border-block: 1px solid rgba(244, 240, 255, 0.1); }
 
+  .cada-peso-theme {
+    --color-apps: hsl(231 99% 62%);
+    --color-apps-hover: hsl(231 80% 54%);
+    --color-apps-foreground: #fff;
+  }
+  .cada-peso-theme ::selection { background: var(--color-apps); color: var(--color-apps-foreground); }
+  .cada-peso-theme .tag-a,
+  .cada-peso-theme .btn-a { color: var(--color-apps-foreground); }
+  .cada-peso-theme .btn-a:hover,
+  .cada-peso-theme .btn-a:active { background: var(--color-apps-hover); filter: none; }
+  .cada-peso-theme .btn-line:active {
+    background: var(--color-apps-hover);
+    border-color: var(--color-apps-hover);
+    color: var(--color-apps-foreground);
+  }
+  @media (hover: hover) {
+    .cada-peso-theme .btn-line:hover {
+      background: var(--color-apps);
+      border-color: var(--color-apps);
+      color: var(--color-apps-foreground);
+    }
+  }
+
   /* Niveles de título. Display: H1 de la entrada. Headline: H2 de sección y H1 de página interior.
      Title: H3. Heading: encabezado chico del pie. Cada nivel se ve igual en todas las páginas. */
   .display { font-family: var(--font-cond); font-weight: 700; font-size: var(--fs-display); line-height: 0.92; text-transform: uppercase; letter-spacing: -0.005em; }
