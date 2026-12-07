@@ -25,8 +25,8 @@ const { app } = Astro.props;
     {app.stack.length > 0 && <p class="stack">La construimos con {app.stack.join(', ')}.</p>}
   </div>
   <figure class="app-vis">
-    {app.imagen && <Image src={app.imagen} alt={`${app.nombre} en escritorio: panel con ingresos, gastos y balance del periodo, y recordatorios de pagos.`} widths={[640, 960, 1280]} sizes="(min-width: 1200px) 31vw, (min-width: 900px) 27vw, 100vw" class="desk" />}
-    {app.imagenMovil && <Image src={app.imagenMovil} alt={`${app.nombre} en celular: periodo activo, botón de nueva transacción y resumen de ingresos, gastos y balance.`} widths={[240, 360, 480]} sizes="(min-width: 900px) 18vw, 60vw" class="mov" />}
+    {app.imagen && <Image src={app.imagen} alt={`${app.nombre} en computadora: tablero con periodo, balance, progreso de gastos, ingresos, gastos y recordatorios de pagos.`} widths={[640, 960, 1280]} sizes="(min-width: 1200px) 31vw, (min-width: 900px) 27vw, 100vw" class="desk" />}
+    {app.imagenMovil && <Image src={app.imagenMovil} alt={`${app.nombre} en celular: balance del periodo, nueva transacción, gastos rápidos y resumen de ingresos y gastos.`} widths={[240, 277]} sizes="(min-width: 900px) 18vw, 60vw" class="mov" />}
     <figcaption class="pie">Vista de ejemplo con datos ficticios.</figcaption>
   </figure>
 </article>
