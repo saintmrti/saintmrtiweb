@@ -61,12 +61,12 @@ const estadoClase = planeada ? 'Próximamente' : 'Disponible';
     </g>
 
     {app && (
-      <g class="ln ln-a" data-linea="a" tabindex="0" role="button" aria-pressed="false" aria-label="Resaltar la línea Apps">
-        <path d="M330 410L270 470V600" fill="none" stroke="var(--color-apps)" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
+      <g class="ln ln-a" style="--apps-line: #f2c14e" data-linea="a" tabindex="0" role="button" aria-pressed="false" aria-label="Resaltar la línea Apps">
+        <path d="M330 410L270 470V600" fill="none" stroke="var(--apps-line)" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" />
         <circle cx="270" cy="600" r="11" fill="#f4f0ff" stroke="#0b0a29" stroke-width="4" />
         <text class="l1" x="240" y="598" text-anchor="end">{app.nombre}</text>
         {app.version && <text class="l2" x="240" y="626" text-anchor="end">{app.version}</text>}
-        <rect x="226" y="640" width="88" height="34" rx="6" fill="var(--color-apps)" /><text class="tagt" x="270" y="665" text-anchor="middle" fill="#0b0a29">APPS</text>
+        <rect x="226" y="640" width="88" height="34" rx="6" fill="var(--apps-line)" /><text class="tagt" x="270" y="665" text-anchor="middle" fill="#0b0a29">APPS</text>
       </g>
     )}
 
@@ -99,6 +99,7 @@ const estadoClase = planeada ? 'Próximamente' : 'Disponible';
   .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
   .ln { transition: opacity 0.25s; cursor: pointer; outline: none; }
   .ln:focus-visible { outline: 2px solid var(--color-apps); outline-offset: 6px; }
+  .ln-a:focus-visible { outline-color: var(--apps-line); }
   .mapa:has(.ln:hover) .ln:not(:hover) { opacity: 0.3; }
   .mapa[data-sel="m"] .ln:not(.ln-m),
   .mapa[data-sel="b"] .ln:not(.ln-b),
