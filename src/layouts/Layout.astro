@@ -55,7 +55,7 @@ const hayApps = (await getCollection('apps')).length > 0;
     {jsonLd && <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />}
     <meta name="generator" content={Astro.generator} />
   </head>
-  <body>
+  <body class={Astro.url.pathname === '/' ? 'cada-peso-home' : undefined}>
     <a class="skip" href="#contenido">Saltar al contenido</a>
     <Nav hayApps={hayApps} />
     <main id="contenido"><slot /></main>
