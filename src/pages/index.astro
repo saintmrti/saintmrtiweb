@@ -46,10 +46,10 @@ const conFormulario = listaEsperaConfigurada || import.meta.env.DEV;
         <a class="alt secundario" href={whatsappUrl('Hola Saint, quiero cotizar una web o una automatización con IA.')} target="_blank" rel="noopener noreferrer">
           <span>¿Buscas una web o automatización con IA?</span>
           <b>Cotiza por WhatsApp</b>
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00ffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--color-construir)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
         </a>
       </div>
-      <div class="hero-mapa">
+      <div class="hero-mapa cada-peso-theme">
         <LineMap
           clase={{ tituloCorto: clase.tituloCorto, estado: clase.estado }}
           servicios={servicios.map((s) => ({ tituloCorto: s.data.tituloCorto, etiqueta: s.data.etiqueta }))}
@@ -148,7 +148,7 @@ const conFormulario = listaEsperaConfigurada || import.meta.env.DEV;
 
   .clase-grid { display: grid; gap: 36px; }
   .estado { display: flex; align-items: center; gap: 10px; margin-top: 20px; font-weight: 600; }
-  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--color-apps); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--color-aprender); }
   .cover :global(img), .cover :global(svg) { display: block; width: 100%; height: auto; border-radius: 18px; }
   .paraquien-t { margin-top: 32px; }
   .paraquien { list-style: none; margin: 20px 0 0; padding: 0; display: grid; gap: 12px; }
