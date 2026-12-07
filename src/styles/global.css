@@ -159,6 +159,19 @@
   @media (hover: hover) {
     .btn-line:hover { background: var(--color-aprender); border-color: var(--color-aprender); color: var(--color-ground); }
   }
+  .cada-peso-theme .btn-feedback { border-color: var(--color-aprender); color: var(--color-aprender); }
+  .cada-peso-theme .btn-feedback:active {
+    background: var(--color-aprender);
+    border-color: var(--color-aprender);
+    color: var(--color-ground);
+  }
+  @media (hover: hover) {
+    .cada-peso-theme .btn-feedback:hover {
+      background: var(--color-aprender);
+      border-color: var(--color-aprender);
+      color: var(--color-ground);
+    }
+  }
   .btn-full { width: 100%; }
 
   .field { width: 100%; height: 46px; padding: 0 14px; border-radius: 8px; border: 2px solid rgba(244, 240, 255, 0.28); background: #0a0927; color: var(--color-porcelain); font: 500 var(--fs-body) var(--font-sans); transition: border-color 0.2s; }
