@@ -19,7 +19,7 @@ const { app } = Astro.props;
         <a class="btn btn-a" href={app.url} target="_blank" rel="noopener noreferrer">Abrir {app.nombre}</a>
       )}
       {app.estado === 'proximamente' && <span class="tag tag-p">Próximamente</span>}
-      <a class="btn btn-line btn-feedback" href="https://tinyurl.com/28lvwqv6" target="_blank" rel="noopener noreferrer">Cuéntanos qué mejorarías</a>
+      <a class="btn btn-line btn-feedback" href="https://docs.google.com/forms/d/e/1FAIpQLSe7fyJFMQg-s1oFsINZqEKUn9M_2EgMDLQ51HsebbuxYbnFZg/viewform" target="_blank" rel="noopener noreferrer">Cuéntanos qué mejorarías</a>
     </div>
     {app.stack.length > 0 && <p class="stack">La construimos con {app.stack.join(', ')}.</p>}
   </div>
