@@ -8,12 +8,34 @@ const apps = (await getCollection('apps')).sort((a, b) => a.data.orden - b.data.
 if (apps.length === 0) return Astro.redirect('/');
 ---
 <Layout title="Apps · saintmrti" description="Conoce Cada Peso, nuestra app para organizar tus gastos, definir metas por categoría y prepararte para tu siguiente pago.">
-  <section class="wrap seccion" style="--linea: var(--color-apps)">
+  <section class="wrap seccion apps-page" style="--linea: var(--color-apps)">
     <h1 class="h2">Nuestras apps</h1>
     <div class="lista">{apps.map((a) => <AppFicha app={a.data} />)}</div>
   </section>
 </Layout>
 
 <style>
+  .apps-page {
+    --color-apps: hsl(231 99% 62%);
+    --color-apps-hover: hsl(231 80% 54%);
+    --color-apps-foreground: #fff;
+  }
+  .apps-page ::selection { background: var(--color-apps); color: var(--color-apps-foreground); }
+  .apps-page :global(.tag-a),
+  .apps-page :global(.btn-a) { color: var(--color-apps-foreground); }
+  .apps-page :global(.btn-a:hover),
+  .apps-page :global(.btn-a:active) { background: var(--color-apps-hover); filter: none; }
+  .apps-page :global(.btn-line:active) {
+    background: var(--color-apps-hover);
+    border-color: var(--color-apps-hover);
+    color: var(--color-apps-foreground);
+  }
+  @media (hover: hover) {
+    .apps-page :global(.btn-line:hover) {
+      background: var(--color-apps);
+      border-color: var(--color-apps);
+      color: var(--color-apps-foreground);
+    }
+  }
   .lista { margin-top: 40px; display: grid; gap: 64px; }
 </style>
