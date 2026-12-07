@@ -95,25 +95,26 @@
   .banda { background: var(--color-band); border-block: 1px solid rgba(244, 240, 255, 0.1); }
 
   .cada-peso-theme {
-    --color-apps: hsl(231 99% 62%);
-    --color-apps-hover: hsl(231 80% 54%);
-    --color-apps-foreground: #fff;
+    --color-apps: #a879b0;
+    --color-apps-hover: #4e3a85;
+    --color-apps-foreground: var(--color-ground);
+    --color-apps-hover-foreground: var(--color-porcelain);
   }
   .cada-peso-theme ::selection { background: var(--color-apps); color: var(--color-apps-foreground); }
   .cada-peso-theme .tag-a,
   .cada-peso-theme .btn-a { color: var(--color-apps-foreground); }
   .cada-peso-theme .btn-a:hover,
-  .cada-peso-theme .btn-a:active { background: var(--color-apps-hover); filter: none; }
+  .cada-peso-theme .btn-a:active { background: var(--color-apps-hover); color: var(--color-apps-hover-foreground); filter: none; }
   .cada-peso-theme .btn-line:active {
     background: var(--color-apps-hover);
     border-color: var(--color-apps-hover);
-    color: var(--color-apps-foreground);
+    color: var(--color-apps-hover-foreground);
   }
   @media (hover: hover) {
     .cada-peso-theme .btn-line:hover {
-      background: var(--color-apps);
-      border-color: var(--color-apps);
-      color: var(--color-apps-foreground);
+      background: var(--color-apps-hover);
+      border-color: var(--color-apps-hover);
+      color: var(--color-apps-hover-foreground);
     }
   }
 
