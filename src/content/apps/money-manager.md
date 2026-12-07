@@ -1,14 +1,14 @@
 ---
-nombre: Money Manager
-descripcion: Creamos Money Manager para que organices tus ingresos y gastos en periodos a tu medida, desde el celular o la computadora.
+nombre: Cada Peso
+descripcion: Creamos Cada Peso para que sepas cuánto puedes gastar hasta tu siguiente pago y organices tus ingresos y gastos desde el celular o la computadora.
 estado: disponible
 version: Versión 1
 nota: Seguimos mejorando la app con los comentarios de quienes la usan.
-url: https://moneymanager.saintmrti.com
-imagen: ../../assets/apps/money-manager-escritorio-recorte.png
-imagenMovil: ../../assets/apps/money-manager-movil.png
+url: https://cadapeso.mx
+imagen: ../../assets/apps/cada-peso-escritorio.jpg
+imagenMovil: ../../assets/apps/cada-peso-movil.jpg
 funciones:
-  - "Elige el periodo que te funciona: una semana, una catorcena o un mes"
+  - Organiza tus periodos por mes, quincena o con fechas propias
   - Define metas por categoría y compáralas con lo que gastas
   - Importa tus movimientos desde Monefy
   - Comparte gastos y programa pagos
