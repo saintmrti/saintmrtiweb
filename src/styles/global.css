@@ -94,6 +94,7 @@
   .seccion { padding-block: clamp(64px, 9vw, 120px); }
   .banda { background: var(--color-band); border-block: 1px solid rgba(244, 240, 255, 0.1); }
 
+  body.cada-peso-home,
   .cada-peso-theme {
     --color-apps: #a879b0;
     --color-apps-hover: #4e3a85;
