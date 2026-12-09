@@ -5,8 +5,8 @@ estado: disponible
 version: Versión 1
 nota: Seguimos mejorando la app con los comentarios de quienes la usan.
 url: https://cadapeso.mx
-imagen: ../../assets/apps/cada-peso-escritorio.jpg
-imagenMovil: ../../assets/apps/cada-peso-movil.jpg
+imagen: ../../assets/apps/cada-peso-escritorio.webp
+imagenMovil: ../../assets/apps/cada-peso-movil.webp
 funciones:
   - Organiza tus periodos por mes, quincena o con fechas propias
   - Define metas por categoría y compáralas con lo que gastas

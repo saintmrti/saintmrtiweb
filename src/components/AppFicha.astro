@@ -24,8 +24,8 @@ const { app } = Astro.props;
     {app.stack.length > 0 && <p class="stack">La construimos con {app.stack.join(', ')}.</p>}
   </div>
   <figure class="app-vis">
-    {app.imagen && <Image src={app.imagen} alt={`${app.nombre} en computadora: tablero con periodo, balance, progreso de gastos, ingresos, gastos y recordatorios de pagos.`} widths={[640, 960, 1280]} sizes="(min-width: 1200px) 31vw, (min-width: 900px) 27vw, 100vw" class="desk" />}
-    {app.imagenMovil && <Image src={app.imagenMovil} alt={`${app.nombre} en celular: balance del periodo, nueva transacción, gastos rápidos y resumen de ingresos y gastos.`} widths={[240, 277]} sizes="(min-width: 900px) 18vw, 60vw" class="mov" />}
+    {app.imagen && <Image src={app.imagen} alt={`${app.nombre} en computadora: tablero con el periodo, el balance disponible, ingresos, gastos y botones para anotar una transacción o un gasto rápido.`} widths={[640, 960, 1280, 1600, 2000]} sizes="(min-width: 1200px) 31vw, (min-width: 900px) 27vw, 100vw" quality={90} class="desk" />}
+    {app.imagenMovil && <Image src={app.imagenMovil} alt={`${app.nombre} en celular: balance del periodo, nueva transacción, importar y gastos rápidos.`} widths={[240, 480, 520, 660, 780]} sizes="(min-width: 1445px) 260px, (min-width: 1000px) 18vw, (min-width: 900px) 180px, 220px" quality={90} class="mov" />}
     <figcaption class="pie">Vista de ejemplo con datos ficticios.</figcaption>
   </figure>
 </article>
